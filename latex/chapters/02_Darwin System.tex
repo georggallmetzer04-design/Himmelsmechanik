@@ -1,0 +1,44 @@
+\section{Darwin System}    
+
+
+Zuerst haben wir uns mit dem Darwin-System befasst. Dieses hat ein Massenverhältnis von $1/10$ was einem $\mu$ von $1/11$ entspricht. Hierbei ist ein Transit
+ab ca. $E_J = -1.78$ möglich, auch wenn der simulierte Orbit von K3 weiterhin
+nur um den Hauptkörper kreist. Energien unter $E_J = -1.79$ erzeugen zwei getrennte
+Hill-Regionen. Ab $E_J = -1.72$ ist es K3 auch möglich, dem System zu entkommen.\\
+
+Desto höher die Jacobi-Energie wird, desto größer werden auch Hill-Regionen, 
+zuerst verschmelzen diese zwischen den Körpern bei L1, danach öffnet sich der L2. 
+Steigt die Energie weiter an öffnet sich auch der L3 und zum
+Schluss bleiben verbotene Zonen bei L4 und L5 übrig, bis diese komplett verschwinden.\\
+
+Wenn die Lagrange-Punkte in den verbotenen Hill-Regionen liegen, kann K3 diese
+physikalisch nicht erreichen.\\
+
+Bei niedriger $E_J$ hat K3 einen Orbit rein um den massiveren Körper. Wird die Energie
+erhöht, nähert er sich immer weiter dem zweiten Körper an, kann aber noch keinen Transit
+durchführen. Wird die Energie noch größer und der L1 öffnet sich, kann K3 auch zum
+zweiten Körper gelangen. Ab der Energie, bei der sich L2 öffnet, kann K3 dem System entfliehen,
+öffnet sich auch noch L3, wird eine weitere Fluchtmöglichkeit geschaffen.\\
+
+Physikalisch kann ein Körper bei gegebener Jacobi-Energie niemals in die verbotenen
+Regionen eindringen. An der Grenzkurve verschwindet seine Geschwindigkeit im
+mitrotierenden Bezugssystem. Bei der numerischen Auswertung können jedoch
+Integrationsfehler zu einer Verletzung der Erhaltung der Jacobi-Energie führen,
+wodurch ein Orbit in eine ursprünglich verbotene Region eindringen kann. Auch eine
+zu geringe Auflösung der Plots kann ein scheinbares Eindringen verursachen.
+
+    
+    
+        \begin{figure}[htbp]
+            \centering
+            \includegraphics[width=\linewidth]{latex/Bilder/darwin_hill.png}
+            \caption{Darwin-System: Hill-Regionen, verbotene Zonen und Lagrangepunkte.}
+            \label{fig:darwin_hill}
+        \end{figure}
+
+        \begin{figure}[htbp]
+            \centering
+            \includegraphics[width=\linewidth]{latex/Bilder/darwin_orbit.png}
+            \caption{Darwin-System: Orbits von K3.}
+            \label{fig:darwin_orbit}
+        \end{figure}
